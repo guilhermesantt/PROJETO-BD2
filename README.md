@@ -1,6 +1,7 @@
 # Projeto Final - Banco de Dados II
 
-**Aluno(s):** Guilherme de Santana e Alexandre Maia
+**Aluno(s):** **Guilherme de Santana e Alexandre Maia**
+==========================================================
 **Professor:** Wuldson Franco
 
 ## Tema
